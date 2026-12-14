@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Josi Cosméticos — beleza, cuidado e autoestima.">
+  <title>Josi Cosméticos | Sua beleza, seu momento</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="loginScreen" class="login-screen">
+    <div class="login-card">
+      <div class="brand-mark">J</div>
+      <p class="eyebrow">BELEZA • CUIDADO • AUTOESTIMA</p>
+      <h1>Josi <span>Cosméticos</span></h1>
+      <p class="login-intro">Entre para conhecer nossa seleção especial de beleza.</p>
+      <form id="loginForm">
+        <label for="customerName">Seu nome</label>
+        <input id="customerName" type="text" placeholder="Como podemos chamar você?" autocomplete="name" required>
+        <label for="demoPassword">Senha demonstrativa</label>
+        <input id="demoPassword" type="password" placeholder="Digite 1234" required>
+        <p id="loginError" class="error-message" aria-live="polite"></p>
+        <button class="button button-primary button-full" type="submit">Entrar na loja <span>→</span></button>
+      </form>
+      <p class="demo-note">Acesso de demonstração: use qualquer nome e a senha <strong>1234</strong>.</p>
+    </div>
+    <div class="login-decoration"><span>Cuide de você.</span><span>Você merece esse carinho.</span></div>
+  </div>
+
+  <div id="store" class="hidden">
+    <div class="announcement">Um toque de carinho em cada escolha ✨</div>
+    <header class="site-header">
+      <a class="logo" href="#inicio" aria-label="Josi Cosméticos - início">Josi <span>Cosméticos</span></a>
+      <nav class="main-nav">
+        <a href="#inicio">Início</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#sobre">Sobre</a>
+      </nav>
+      <div class="header-actions">
+        <span id="welcomeText" class="welcome-text"></span>
+        <button id="cartToggle" class="cart-button" aria-label="Abrir sacola">Sacola <span id="cartCount">0</span></button>
+        <button id="logoutButton" class="logout-button">Sair</button>
+      </div>
+    </header>
+
+    <main>
+      <section id="inicio" class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">SEU MOMENTO DE BRILHAR</p>
+          <h1>Beleza que combina <em>com você.</em></h1>
+          <p>Descubra produtos escolhidos com carinho para realçar sua beleza e transformar sua rotina em um momento especial.</p>
+          <a class="button button-primary" href="#produtos">Explorar produtos <span>→</span></a>
+          <div class="hero-footnote">♡ Atendimento próximo e cheio de carinho</div>
+        </div>
+        <div class="hero-art" role="img" aria-label="Produtos de beleza em tons rosados">
+          <div class="hero-circle"></div>
+          <div class="hero-caption"><span>BELEZA</span><strong>do seu jeito</strong></div>
+          <div class="floating-tag">feito para<br><b>você ♡</b></div>
+        </div>
+      </section>
+
+      <section class="benefits">
+        <div><span>♡</span><p><strong>Escolhas especiais</strong><small>Produtos selecionados</small></p></div>
+        <div><span>✧</span><p><strong>Atendimento carinhoso</strong><small>Estamos aqui para ajudar</small></p></div>
+        <div><span>♧</span><p><strong>Pedido fácil</strong><small>Finalize pelo WhatsApp</small></p></div>
+      </section>
+
+      <section id="produtos" class="products-section">
+        <div class="section-heading">
+          <div><p class="eyebrow">NOSSA SELEÇÃO</p><h2>Encontre seu <em>favorito</em></h2></div>
+          <p>Um carinho para sua rotina, um detalhe para você se sentir ainda mais linda.</p>
+        </div>
+        <div class="filter-row" id="filters">
+          <button class="filter active" data-category="Todos">Todos</button>
+          <button class="filter" data-category="Skincare">Skincare</button>
+          <button class="filter" data-category="Maquiagem">Maquiagem</button>
+          <button class="filter" data-category="Perfumes">Perfumes</button>
+          <button class="filter" data-category="Cabelos">Cabelos</button>
+        </div>
+        <div id="productGrid" class="product-grid"></div>
+      </section>
+
+      <section id="sobre" class="about-section">
+        <div class="about-flower">✿</div>
+        <div><p class="eyebrow">UM CARINHO EM FORMA DE BELEZA</p><h2>Seu cuidado também é <em>prioridade.</em></h2>
+          <p>Na Josi Cosméticos, cada produto é uma oportunidade de reservar um tempinho para você. Explore nosso catálogo e fale com a gente para fazer seu pedido.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer><a class="logo" href="#inicio">Josi <span>Cosméticos</span></a><p>Beleza, cuidado e autoestima. ♡</p><small>© <span id="year"></span> Josi Cosméticos</small></footer>
+
+    <div id="cartBackdrop" class="cart-backdrop"></div>
+    <aside id="cartDrawer" class="cart-drawer" aria-label="Sua sacola" aria-hidden="true">
+      <div class="cart-heading"><div><p class="eyebrow">SEUS FAVORITOS</p><h2>Sua sacola</h2></div><button id="closeCart" class="close-button" aria-label="Fechar sacola">×</button></div>
+      <div id="cartItems" class="cart-items"><p class="empty-cart">Sua sacola está esperando por escolhas especiais. ♡</p></div>
+      <div class="cart-bottom"><div class="cart-total"><span>Total</span><strong id="cartTotal">R$ 0,00</strong></div><button id="checkoutButton" class="button button-primary button-full">Pedir pelo WhatsApp ↗</button><small>O pedido será enviado para confirmação pelo WhatsApp.</small></div>
+    </aside>
+    <div id="toast" class="toast" role="status"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
