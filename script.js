@@ -15,8 +15,6 @@ const products = [
   }
 ];
    
-];
-
 let cart = [];
 let customer = "";
 
