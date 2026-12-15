@@ -145,3 +145,306 @@ footer p, footer small { color: var(--muted); font-size: 11px; }
   .login-card { padding: 34px 25px; }
   .login-decoration { display: none; }
 }
+
+/* =====================================
+   JOSI COSMÉTICOS - TEMA PRETO E DOURADO
+   ===================================== */
+
+:root {
+  --pink: #2b2418;
+  --pink-deep: #b38b35;
+  --rose: #d4af37;
+  --nude: #211b12;
+  --cream: #11100d;
+  --gold: #d4af37;
+  --ink: #f4e8c8;
+  --muted: #c0b18e;
+  --line: #59451f;
+  --shadow: 0 18px 55px rgba(0,0,0,.45);
+}
+
+body {
+  background: #0b0b0b;
+  color: var(--ink);
+}
+
+.announcement {
+  background: #b38b35;
+  color: #090909;
+}
+
+.site-header {
+  background: rgba(8,8,8,.97);
+  border-color: var(--gold);
+}
+
+.logo, .logo span {
+  color: var(--gold);
+}
+
+.main-nav,
+.cart-button,
+.logout-button,
+.welcome-text {
+  color: #e8d9b5;
+}
+
+.main-nav a:hover {
+  color: var(--gold);
+}
+
+.cart-button span {
+  background: var(--gold);
+  color: #090909;
+}
+
+.hero {
+  background: linear-gradient(120deg, #090909, #211a0d, #090909);
+}
+
+.hero h1,
+.section-heading h2,
+.about-section h2 {
+  color: #f1dfad;
+}
+
+h1 em, h2 em {
+  color: var(--gold);
+}
+
+.hero-copy > p:not(.eyebrow),
+.hero-footnote {
+  color: #c7b994;
+}
+
+.eyebrow,
+.benefits > div > span {
+  color: var(--gold);
+}
+
+.hero-art {
+  background:
+    radial-gradient(ellipse at 52% 45%, #5a4520 0 29%, transparent 30%),
+    linear-gradient(140deg, #292013, #090909);
+}
+
+.hero-caption {
+  color: #f0d88f;
+}
+
+.hero-circle {
+  border-color: rgba(212,175,55,.7);
+}
+
+.floating-tag {
+  background: #17130c;
+  color: #e8d9b5;
+  border: 1px solid var(--gold);
+}
+
+.floating-tag b {
+  color: var(--gold);
+}
+
+.benefits {
+  background: #11100d;
+  border-color: var(--line);
+}
+
+.benefits small,
+.section-heading > p {
+  color: var(--muted);
+}
+
+.products-section {
+  background: #0b0b0b;
+}
+
+.filter {
+  background: #17130c;
+  border-color: var(--gold);
+  color: #e8d9b5;
+}
+
+.filter.active,
+.filter:hover {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: #090909;
+}
+
+.product-card {
+  background: #17130c;
+  border: 1px solid #6e5524;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.product-image {
+  background: #211a0d;
+}
+
+.product-tag {
+  background: #d4af37;
+  color: #090909;
+}
+
+.product-info h3 {
+  color: #f1dfad;
+}
+
+.product-description {
+  color: #c0b18e;
+}
+
+.product-category,
+.product-price {
+  color: var(--gold);
+}
+
+.add-button {
+  background: linear-gradient(135deg, #a77b18, #f3d778);
+  color: #090909;
+}
+
+.add-button:hover {
+  background: #fff0b5;
+  color: #090909;
+}
+
+.about-section {
+  background: linear-gradient(120deg, #211a0d, #100f0c);
+  border: 1px solid #806326;
+}
+
+.about-flower {
+  color: var(--gold);
+}
+
+.about-section p:last-child {
+  color: #d0c09b;
+}
+
+footer {
+  background: #080808;
+  border-top: 1px solid var(--gold);
+}
+
+footer p,
+footer small {
+  color: #c0b18e;
+}
+
+.login-screen {
+  background:
+    radial-gradient(circle at 15% 15%, #493817, transparent 34%),
+    radial-gradient(circle at 85% 80%, #30230e, transparent 35%),
+    #080808;
+}
+
+.login-card {
+  background: rgba(20,18,13,.97);
+  border: 1px solid var(--gold);
+  box-shadow: 0 18px 55px rgba(0,0,0,.65);
+}
+
+.brand-mark {
+  color: var(--gold);
+  border-color: var(--gold);
+}
+
+.login-card h1,
+.login-card h1 span {
+  color: var(--gold);
+}
+
+.login-intro,
+.demo-note {
+  color: #c0b18e;
+}
+
+.login-card label {
+  color: #f1dfad;
+}
+
+.login-card input {
+  background: #0b0b0b;
+  border-color: #806326;
+  color: white;
+}
+
+.login-card input:focus {
+  border-color: var(--gold);
+}
+
+.button-primary {
+  background: linear-gradient(135deg, #a77b18, #f3d778);
+  color: #090909;
+}
+
+.button-primary:hover {
+  background: #f8e5a5;
+}
+
+.login-decoration {
+  color: var(--gold);
+}
+
+.cart-backdrop {
+  background: rgba(0,0,0,.75);
+}
+
+.cart-drawer {
+  background: #11100d;
+  color: #f4e8c8;
+  border-left: 1px solid var(--gold);
+}
+
+.cart-heading {
+  border-color: var(--gold);
+}
+
+.cart-heading h2 {
+  color: var(--gold);
+}
+
+.close-button {
+  color: var(--gold);
+}
+
+.empty-cart,
+.cart-line,
+.cart-total {
+  color: #f4e8c8;
+}
+
+.cart-line {
+  border-color: #59451f;
+}
+
+.cart-line small,
+.cart-bottom > small {
+  color: #c0b18e;
+}
+
+.quantity-controls button {
+  background: #211a0d;
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+.cart-bottom {
+  border-color: var(--gold);
+}
+
+.toast {
+  background: #d4af37;
+  color: #090909;
+  border: 1px solid #f3d778;
+}
+
+@media (max-width: 560px) {
+  .main-nav {
+    border-color: #59451f;
+  }
+}
