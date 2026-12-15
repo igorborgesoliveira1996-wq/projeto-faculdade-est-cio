@@ -33,7 +33,7 @@ const products = [
   },
 {
   id: 4,
-  name: "Conjunto Azul Claro",
+  name: "Conjunto azul Claro",
   category: "Lingerie",
   price: 39.90,
   description: "Lindo conjunto de lingerie azul claro.",
