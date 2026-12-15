@@ -4,14 +4,7 @@
 const WHATSAPP_NUMBER = "5551990128592"; // Brasil + DDD 51 + número informado
 
 const products = [
-  { id: 1, name: "Sérum Iluminador", category: "Skincare", price: 49.90, description: "Um cuidado leve para uma pele com viço.", tag: "MAIS VENDIDO", image: "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=85" },
-  { id: 2, name: "Creme Hidratante", category: "Skincare", price: 59.90, description: "Hidratação e carinho para sua rotina.", tag: "CUIDADO DIÁRIO", image: "https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=700&q=85" },
-  { id: 3, name: "Batom Rosé", category: "Maquiagem", price: 32.90, description: "Um toque de cor elegante para os lábios.", tag: "QUERIDINHO", image: "https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=700&q=85" },
-  { id: 4, name: "Paleta Nude", category: "Maquiagem", price: 69.90, description: "Tons versáteis para criar seu visual.", tag: "ESSENCIAL", image: "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=700&q=85" },
-  { id: 5, name: "Perfume Floral", category: "Perfumes", price: 89.90, description: "Uma fragrância delicada e marcante.", tag: "ESPECIAL", image: "https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=700&q=85" },
-  { id: 6, name: "Body Splash", category: "Perfumes", price: 44.90, description: "Frescor perfumado para todos os momentos.", tag: "LEVEZA", image: "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=700&q=85" },
-  { id: 7, name: "Óleo Capilar", category: "Cabelos", price: 39.90, description: "Brilho e maciez para finalizar seus fios.", tag: "BRILHO EXTRA", image: "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=700&q=85" },
-  { id: 8, name: "Máscara Nutritiva", category: "Cabelos", price: 54.90, description: "Um momento de cuidado para seus cabelos.", tag: "AUTOCUIDADO", image: "https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&w=700&q=85" }
+   
 ];
 
 let cart = [];
@@ -160,7 +153,7 @@ document.getElementById("checkoutButton").addEventListener("click", () => {
   const lines = cart.map(item => `• ${item.name} — ${item.quantity} x ${money(item.price)} = ${money(item.price * item.quantity)}`);
   const total = cart.reduce((sum, item) => sum + item.price * item.quantity, 0);
   const message = [
-    "Olá! Gostaria de fazer um pedido na Josi Cosméticos. ♡",
+    "Olá! Gostaria de fazer um pedido na Lust Cosméticos. ♡",,
     `Nome: ${customer}`,
     "",
     ...lines,
