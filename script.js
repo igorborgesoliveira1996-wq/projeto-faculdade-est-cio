@@ -3,6 +3,36 @@
 
 const WHATSAPP_NUMBER = "5551990128592"; // Brasil + DDD 51 + número informado
 
+const products = [
+  {
+    id: 1,
+    name: "Conjunto Azul",
+    category: "Lingerie",
+    price: 39.90,
+    description: "Lindo conjunto de lingerie azul.",
+    tag: "NOVIDADE",
+    image: "conjunto azul.jpeg"
+  },
+  {
+    id: 2,
+    name: "Conjunto Rosa",
+    category: "Lingerie",
+    price: 39.90,
+    description: "Lindo conjunto de lingerie rosa.",
+    tag: "DESTAQUE",
+    image: "conjunto rosa.jpeg"
+  },
+  {
+    id: 3,
+    name: "Conjunto Vermelho",
+    category: "Lingerie",
+    price: 39.90,
+    description: "Lindo conjunto de lingerie vermelho.",
+    tag: "NOVIDADE",
+    image: "conjunto vermelho.jpeg"
+  }
+];
+
 
    
 let cart = [];
