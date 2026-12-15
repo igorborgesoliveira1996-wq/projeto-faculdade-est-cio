@@ -7,7 +7,7 @@ const products = [const products = [
   {
     id: 1,
     name: "Conjunto Langerie",
-    category: "Langerie",
+    category: "Todos",
     price: 39.90,
     description: "Descrição do produto.",
     tag: "NOVIDADE",
