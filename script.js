@@ -30,7 +30,17 @@ const products = [
     description: "Lindo conjunto de lingerie vermelho.",
     tag: "NOVIDADE",
     image: "conjunto vermelho.jpeg"
-  }
+  },
+{
+  id: 4,
+  name: "Conjunto Azul Claro",
+  category: "Lingerie",
+  price: 39.90,
+  description: "Lindo conjunto de lingerie azul claro.",
+  tag: "NOVIDADE",
+  image: "conjunto azul claro.jpeg"
+}
+
 ];
 
 
