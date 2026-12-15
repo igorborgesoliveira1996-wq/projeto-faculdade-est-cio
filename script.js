@@ -3,7 +3,7 @@
 
 const WHATSAPP_NUMBER = "5551990128592"; // Brasil + DDD 51 + número informado
 
-const products = [const products = [
+const products = [
   {
     id: 1,
     name: "Conjunto Langerie",
