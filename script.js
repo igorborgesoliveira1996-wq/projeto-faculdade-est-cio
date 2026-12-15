@@ -3,7 +3,17 @@
 
 const WHATSAPP_NUMBER = "5551990128592"; // Brasil + DDD 51 + número informado
 
-const products = [
+const products = [const products = [
+  {
+    id: 1,
+    name: "Conjunto Langerie",
+    category: "Langerie",
+    price: 39.90,
+    description: "Descrição do produto.",
+    tag: "NOVIDADE",
+    image: "imagem/conjunto azul claro.jpg"
+  }
+];
    
 ];
 
