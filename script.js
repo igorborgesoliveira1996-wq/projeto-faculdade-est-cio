@@ -11,7 +11,7 @@ const products = [
     price: 39.90,
     description: "Descrição do produto.",
     tag: "NOVIDADE",
-    image: "conjunto azul claro.jpg"
+    image: "conjunto azul claro.jpeg"
   }
 ];
    
@@ -161,7 +161,7 @@ document.getElementById("checkoutButton").addEventListener("click", () => {
   const lines = cart.map(item => `• ${item.name} — ${item.quantity} x ${money(item.price)} = ${money(item.price * item.quantity)}`);
   const total = cart.reduce((sum, item) => sum + item.price * item.quantity, 0);
   const message = [
-    "Olá! Gostaria de fazer um pedido na Lust Cosméticos. ♡",,
+    "Olá! Gostaria de fazer um pedido na Lust Cosméticos. ♡",
     `Nome: ${customer}`,
     "",
     ...lines,
