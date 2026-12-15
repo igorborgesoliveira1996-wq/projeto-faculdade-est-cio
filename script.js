@@ -11,7 +11,7 @@ const products = [const products = [
     price: 39.90,
     description: "Descrição do produto.",
     tag: "NOVIDADE",
-    image: "imagem/conjunto azul claro.jpg"
+    image: "conjunto azul claro.jpg"
   }
 ];
    
